@@ -128,7 +128,7 @@ export const Addresses = () => {
           </button>
         </div>
       ) : (
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))', gap: '1.5rem' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(min(280px, 100%), 1fr))', gap: '1.25rem' }}>
           {addresses.map((a) => (
             <div
               key={a.id}
@@ -249,7 +249,7 @@ export const Addresses = () => {
                   onChange={(e) => setFormData({ ...formData, address_line2: e.target.value })}
                 />
               </div>
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(180px, 100%), 1fr))', gap: '1rem' }}>
                 <div className="form-group">
                   <label>City *</label>
                   <input

@@ -484,7 +484,7 @@ export const Checkout = () => {
 
                 {/* Card Input Controls */}
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '1rem' }}>
-                  <div className="form-group" style={{ gridColumn: 'span 2' }}>
+                  <div className="form-group" style={{ gridColumn: '1 / -1' }}>
                     <label style={{ fontWeight: 700, fontSize: '0.9rem', marginBottom: '0.4rem', display: 'block' }}>
                       16-Digit Card Number *
                     </label>
@@ -499,7 +499,7 @@ export const Checkout = () => {
                     />
                   </div>
 
-                  <div className="form-group" style={{ gridColumn: 'span 2' }}>
+                  <div className="form-group" style={{ gridColumn: '1 / -1' }}>
                     <label style={{ fontWeight: 700, fontSize: '0.9rem', marginBottom: '0.4rem', display: 'block' }}>
                       Cardholder Full Name *
                     </label>
@@ -1067,7 +1067,7 @@ export const Checkout = () => {
                   onChange={(e) => setNewAddr({ ...newAddr, address_line2: e.target.value })}
                 />
               </div>
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: '1rem', marginBottom: '1.25rem' }}>
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(140px, 100%), 1fr))', gap: '1rem', marginBottom: '1.25rem' }}>
                 <div className="form-group">
                   <label style={{ fontWeight: 700, fontSize: '0.9rem', marginBottom: '0.35rem', display: 'block' }}>City *</label>
                   <input

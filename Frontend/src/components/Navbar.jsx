@@ -89,11 +89,11 @@ export const Navbar = () => {
       {/* Top Announcement Bar */}
       <div className="top-announcement-bar">
         <div className="announcement-content">
-          <span>🔥 <strong>Mega Festive Carnival:</strong> Up to 50% Off Electronics & Premium Wearables</span>
-          <span className="announcement-divider">•</span>
-          <span>🚚 Free Express Shipping on orders over ₹1,000</span>
-          <span className="announcement-divider">•</span>
-          <span>⚡ 7-Day Easy Returns & Instant Refunds</span>
+          <span>🔥 <strong>Mega Festive Carnival:</strong> Up to 50% Off Electronics &amp; Wearables</span>
+          <span className="announcement-divider announcement-extra">•</span>
+          <span className="announcement-extra">🚚 Free Express Shipping over ₹1,000</span>
+          <span className="announcement-divider announcement-extra">•</span>
+          <span className="announcement-extra">⚡ 7-Day Easy Returns</span>
         </div>
       </div>
 
@@ -116,7 +116,7 @@ export const Navbar = () => {
               <input
                 type="text"
                 className="search-input"
-                placeholder="Search products, brands, laptops, headphones, shoes..."
+                placeholder="Search products, brands, categories..."
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
                 onFocus={() => setSearchFocused(true)}

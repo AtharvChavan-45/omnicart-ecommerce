@@ -96,7 +96,7 @@ export const Profile = () => {
         )}
 
         <form onSubmit={handleSubmit}>
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1.25rem' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(220px, 100%), 1fr))', gap: '1.25rem' }}>
             <div className="form-group">
               <label style={{ fontWeight: 600 }}>First Name</label>
               <input
@@ -153,7 +153,7 @@ export const Profile = () => {
             />
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1.25rem' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(220px, 100%), 1fr))', gap: '1.25rem' }}>
             <div className="form-group">
               <label style={{ fontWeight: 600 }}>Date of Birth</label>
               <input
